@@ -1,0 +1,1 @@
+<div>I am component</div>
